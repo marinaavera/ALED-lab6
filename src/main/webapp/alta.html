@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="stylesheet" href="estilos.css">
+	<meta charset="UTF-8">
+	<title>Gestión Hospitalaria</title>
+</head>
+<body>
+	<table>
+        <tr>
+            <td>
+                <img src="logo.png" alt="Logo de la asignatura" width="100">
+            </td>
+            <td>
+                <h1>Gestión Hospitalaria</h1>
+            </td>
+        </tr>
+    </table>
+    
+    <nav>
+    	<a href="index.htlm">Inicio</a>
+    	<a href="alta.htlm">Alta</a>
+    	<a href="baja.htlm">Baja</a>
+    	<a href="consulta.htlm">Consulta</a>
+    </nav>
+    
+    <main>
+    	<h2>Alta</h2>
+    	 <form name="formulario" action="alta" method="POST"
+              onsubmit="return validar()">
+
+            <p>
+                Nombre:
+                <input type="text" name="nombre" required>
+            </p>
+
+            <p>
+                Apellidos:
+                <input type="text" name="apellidos" required>
+            </p>
+
+            <p>
+                DNI:
+                <input type="text" name="dni" required>
+            </p>
+
+            <input type="submit" value="Dar de alta">
+
+        </form>
+
+    </main>
+    
+    <footer>
+        <p>Nombre: Marina Vera Vilanova</p>
+        <p>Email: marina.vera@alumnos.upm.es</p>
+    </footer>
+    
+    <script>
+
+        function validar() {
+
+            let numero, letra, letras, formato;
+
+            letras = 'TRWAGMYFPDXBNJZSQVHLCKET';
+            formato = /^\d{8}[a-zA-Z]$/;
+
+            const campoDni = document.forms["formulario"]["dni"];
+            const dni = campoDni.value.trim().toUpperCase();
+
+            if(formato.test(dni)) {
+
+                numero = dni.substr(0, dni.length-1);
+                letra = dni.substr(dni.length-1, 1);
+
+                numero = numero % 23;
+                letras = letras.substring(numero, numero+1);
+
+                if (letras != letra) {
+                    alert("Letra errónea");
+                    return false;
+                }
+                else
+                    return true;
+
+            }
+            else {
+                alert("Formato erróneo");
+                return false;
+            }
+        }
+
+    </script>
+    
+    <nav>
+    
+	    <a href="index.html">Inicio</a>
+	    <a href="alta.html">Alta</a>
+	    <a href="baja.html">Baja</a>
+	    <a href="consulta.html">Consulta</a>
+	</nav>
+    
+</body>
+</html>
