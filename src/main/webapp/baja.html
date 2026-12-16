@@ -1,60 +1,53 @@
-!DOCTYPE html>
+<!DOCTYPE html>
 <html>
 <head>
-	<link rel="stylesheet" href="estilos.css">
-	<meta charset="UTF-8">
-	<title>Gestión Hospitalaria</title>
+<link rel="stylesheet" href="estilos.css">
+<meta charset="UTF-8">
+<title>Gestión Hospitalaria</title>
 </head>
+
 <body>
+
 	<table>
-        <tr>
-            <td>
-                <img src="logo.png" alt="Logo de la asignatura" width="100">
-            </td>
-            <td>
-                <h1>Gestión Hospitalaria</h1>
-            </td>
-        </tr>
-    </table>
-    
-    <nav>
-    	<a href="index.htlm">Inicio</a>
-    	<a href="alta.htlm">Alta</a>
-    	<a href="baja.htlm">Baja</a>
-    	<a href="consulta.htlm">Consulta</a>
-    </nav>
-    
-    <main>
-   <h2>Baja de pacientes</h2>
+		<tr>
+			<td><img src="logo.png" alt="Logo de la asignatura" width="100">
+			</td>
+			<td>
+				<h1>Gestión Hospitalaria</h1>
+			</td>
+		</tr>
+	</table>
+	
+	<nav>
 
-        <form action="baja" method="POST">
-
-            <p>Seleccione el paciente que desea dar de baja:</p>
-
-            <select name="dni">
-                <option value="12345678Z">Marina Vera Vilanova</option>
-                <option value="23456789D">Nuria Serrano Vaquero</option>
-                <option value="34567890A">Ángela Torres González</option>
-            </select>
-
-            <input type="submit" value="Dar de baja">
-
-        </form>
-
-    </main>
-    
-    <footer>
-        <p>Nombre: Marina Vera Vilanova</p>
-        <p>Email: marina.vera@alumnos.upm.es</p>
-    </footer>
-    
-    <nav>
-    
-	    <a href="index.html">Inicio</a>
-	    <a href="alta.html">Alta</a>
-	    <a href="baja.html">Baja</a>
-	    <a href="consulta.html">Consulta</a>
+		<a href="index.html">Inicio</a> <a href="alta.html">Alta</a> <a
+			href="baja.html">Baja</a> <a href="consulta.html">Consulta</a>
 	</nav>
-    
+
+	<section>
+		<h2>Baja de pacientes</h2>
+
+		<form action="baja" method="POST">
+
+			<p>Seleccione el paciente que desea dar de baja:</p>
+
+			<select name="dni">
+				<option value="paciente1">Marina Vera Vilanova</option>
+				<option value="paciente2">Nuria Serrano Vaquero</option>
+				<option value="paciente3">Ángela Torres González</option>
+			</select> <input type="submit" value="Dar de baja">
+
+		</form>
+
+	</section>
+
+	<footer>
+		<p>Contacto: 
+			<a
+				href="https://moodle.upm.es/titulaciones/oficiales/login/login.php">Marina
+				Vera</a> Enviar mail a: <a href="mailto:marina.vera@alumnos.upm.es">marina.vera@alumnos.upm.es</a>
+		</p>
+	</footer>
+
 </body>
 </html>
